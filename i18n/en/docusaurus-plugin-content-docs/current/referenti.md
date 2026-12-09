@@ -11,7 +11,7 @@ The playbook names offices and roles, not individuals: names change, so ask the 
 
 | Role or office | What it handles | Contact |
 | --- | --- | --- |
-| Institutional contact | Rector's Delegate for entrepreneurial culture (Prof. Marco Domenico Santambrogio). The contact for the Thematic Days: registration form, badges, set-up, rooms, administrative acts. | Through the association's president |
+| Institutional contact | Rector's Delegate for entrepreneurial culture (Prof. Marco Domenico Santambrogio). The contact for the Thematic Days: registration form, badges, set-up, rooms, administrative acts. | [marco.santambrogio@polimi.it](mailto:marco.santambrogio@polimi.it)|
 | Career Service | Preliminary check of company contacts, partnership programme for startups and scaleups, rules on logos and visibility. | aziende.careerservice@polimi.it |
 | Corporate Relationship Office (CRO) | Sponsor contracts, financial matters, funds and project codes. | Through the institutional contact |
 | Polimi Innovators, Corporate area | Fundraising and visibility rules for the series. | Through the institutional contact |

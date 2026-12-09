@@ -20,7 +20,7 @@ jobs:
           node-version: 22
       - name: Unpack and build
         run: |
-          mkdir site && tar xzf src.tgz -C site
+          mkdir site && base64 -d src.b64 | tar xz -C site
           cd site && npm install --no-audit --no-fund
           PB_URL=https://${{ github.repository_owner }}.github.io PB_BASE=/${{ github.event.repository.name }}/ npm run build
       - uses: actions/upload-pages-artifact@v3

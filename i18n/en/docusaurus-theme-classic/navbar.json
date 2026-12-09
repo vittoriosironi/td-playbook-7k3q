@@ -1,0 +1,6 @@
+{
+  "title": {"message": "Thematic Day Playbook", "description": "The title in the navbar"},
+  "item.label.Regole": {"message": "Rules", "description": "Navbar item with label Regole"},
+  "item.label.Timeline": {"message": "Timeline", "description": "Navbar item with label Timeline"},
+  "item.label.Ruoli": {"message": "Roles", "description": "Navbar item with label Ruoli"}
+}

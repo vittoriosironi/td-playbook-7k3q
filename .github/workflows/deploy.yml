@@ -18,14 +18,21 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Unpack and build
+          cache: npm
+      - name: Install dependencies
+        run: npm ci --no-audit --no-fund
+      - name: Build
+        env:
+          PB_URL: https://${{ github.repository_owner }}.github.io
+          PB_BASE: /${{ github.event.repository.name }}/
+        run: npm run build
+      - name: Check noindex on every page
         run: |
-          mkdir site && base64 -d src.b64 | tar xz -C site
-          cd site && npm install --no-audit --no-fund
-          PB_URL=https://${{ github.repository_owner }}.github.io PB_BASE=/${{ github.event.repository.name }}/ npm run build
+          missing=$(grep -LE '<meta[^>]*name="?robots"?[^>]*content="noindex' $(find build -name '*.html') || true)
+          if [ -n "$missing" ]; then echo "Pagine senza noindex:"; echo "$missing"; exit 1; fi
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: site/build
+          path: build
   deploy:
     needs: build
     runs-on: ubuntu-latest

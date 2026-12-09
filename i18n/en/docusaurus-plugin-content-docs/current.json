@@ -1,0 +1,6 @@
+{
+  "version.label": {"message": "Next", "description": "The label for version current"},
+  "sidebar.playbook.category.Per iniziare": {"message": "Getting started", "description": "The label for category Per iniziare in sidebar playbook"},
+  "sidebar.playbook.category.Pipeline": {"message": "Pipelines", "description": "The label for category Pipeline in sidebar playbook"},
+  "sidebar.playbook.category.Strumenti": {"message": "Tools", "description": "The label for category Strumenti in sidebar playbook"}
+}

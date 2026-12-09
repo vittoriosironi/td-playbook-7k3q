@@ -11,7 +11,7 @@ Il playbook indica uffici e ruoli, non singole persone: i nominativi cambiano e 
 
 | Ruolo o ufficio | Di cosa si occupa | Contatto |
 | --- | --- | --- |
-| Referente istituzionale | Delegato del Rettore per la cultura imprenditoriale (Prof. Marco Domenico Santambrogio). Referente dei Thematic Day: form di iscrizione, badge, allestimenti, sale, atti amministrativi. |marco.santambrogio@polimi.it|
+| Referente istituzionale | Delegato del Rettore per la cultura imprenditoriale (Prof. Marco Domenico Santambrogio). Referente dei Thematic Day: form di iscrizione, badge, allestimenti, sale, atti amministrativi.[marco.santambrogio@polimi.it](mailto:marco.santambrogio@polimi.it)
 | Career Service | Verifica preliminare dei contatti con le aziende, programma di partnership per startup e scaleup, regole su loghi e visibilità. | aziende.careerservice@polimi.it |
 | Corporate Relationship Office (CRO) | Contratti con gli sponsor, aspetti economici, fondi e codici progetto. | Tramite il referente istituzionale |
 | Polimi Innovators, area Corporate | Fundraising e regole di visibilità della serie. | Tramite il referente istituzionale |

@@ -5,7 +5,7 @@ slug: /pipeline-f-comunicazione
 description: "Post plan, materials, agenda and poster for a Thematic Day, with the rules on logos, names and photos."
 ---
 
-Official communication goes out on the Polimi Innovators channels; the association publishes on its own. The rules on logos and photos apply to both.
+Posts are always made by the Polimi communication office (Polimi Innovators) on the official channels; the association relays their posts on its own channels and can offer suggestions and drafts on how to make them. The rules on logos and photos apply to both.
 
 ## Fixed rules
 
@@ -18,7 +18,7 @@ Official communication goes out on the Polimi Innovators channels; the associati
 1. **Agree the post plan** with the institutional contact.
 2. **Collect materials in a shared folder**: speaker photos (with consent only), graphics, layout drafts.
 3. **Get drafts approved** before sending them to whoever publishes.
-4. **Publish**: Polimi Innovators communication goes out on the official channels; the association publishes on its own channels and relays.
+4. **Publish**: posts go out on the official Polimi communication channels; the association relays them on its own channels.
 5. **After the event**: email the best photos to Polimi Innovators communication and to the graphics office, only with people who gave consent. Thanks are coordinated by the institutional contact.
 
 ## Materials

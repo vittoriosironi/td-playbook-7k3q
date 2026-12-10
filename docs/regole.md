@@ -11,7 +11,7 @@ Sono i gate che valgono per ogni edizione. Sono sequenziali e indipendenti: otte
 2. **Il via libera al primo contatto non copre loghi, comunicazione o partnership.** Ogni passo ha il suo gate.
 3. **Loghi solo con partnership attiva e contratto.** I nomi di aziende e speaker si possono sempre usare; l'unico logo ammesso è quello del main sponsor, a contratto firmato. [Pipeline A](/pipeline-a-startup)
 4. **Locandina e materiali con lo sponsor non circolano prima della firma del contratto**, anche se la grafica è già approvata. [Pipeline B](/pipeline-b-main-sponsor)
-5. **Lo speed dating è sempre tecnico, mai recruiting.** Il recruiting passa solo dal programma di partnership del Career Service.
+5. **Lo speed dating è un'attività tecnica.** Il recruiting è ammesso solo per le startup e le aziende che hanno firmato la partnership con il Career Service.
 6. **La trattativa economica è del CRO.** L'associazione non discute importi con aziende e sponsor.
 
 ## Tabella rapida: chi autorizza cosa

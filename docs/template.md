@@ -7,20 +7,16 @@ description: "Modelli e materiali da riusare per organizzare un Thematic Day."
 
 Modelli nati dalla prima edizione. Copiali e adattali: contengono riferimenti a quell'evento che vanno sostituiti.
 
-## Proporre un evento
-
-- [Bozza del form per le proposte di eventi PIE](https://docs.google.com/forms/d/1XGDxSE3DSNK_ox6Bnz-Eej_txhv1IVqiTibi7oH3bBY/edit): è una bozza in Google Form; il form definitivo è un Microsoft Form predisposto dal referente istituzionale.
-- [Campi del form per le proposte](https://files.instinct.com/7x1fnpm7a646-campi-per-proporre-eventi-pie)
-
 ## Organizzare
 
 - Piano attività e volontari: esempio dalla prima edizione, chiedi una copia al team dell'associazione.
 - Scaletta per le call con le aziende: esempio dalla prima edizione, chiedi una copia al team dell'associazione.
-- [Pagina con il programma dell'evento](https://tinyurl.com/23sjvr4b): modello condivisibile.
+- [Locandina con il programma ufficiale della prima edizione (PDF)](/files/locandina-thematic-day-quantum.pdf): esempio condivisibile di com'era fatto il programma dell'evento. Nella prima edizione il programma aggiornato in tempo reale era nella web app dell'evento.
 
 ## Stampe e grafica
 
-- Badge A6 e file delle etichette: tienili come template in una cartella condivisa dell'associazione, così la prossima edizione parte da un file già pronto.
+- [Template delle etichette badge della prima edizione (PDF)](/files/template-etichette-badge-tdq.pdf): etichette 90x50 mm, 10 per foglio A4, con nome e track (nomi fittizi). Tienilo come template in una cartella condivisa dell'associazione, così la prossima edizione parte da un file già pronto.
+- [Locandina ufficiale della prima edizione (PDF)](/files/locandina-thematic-day-quantum.pdf): riferimento su come è stata fatta la locandina, con grafica dell'ufficio grafico ufficiale e footer con Career Service e Corporate Unit.
 - [Cartella con materiali social e branding](https://drive.google.com/drive/folders/1QAftqX9i5YFRVjWyXJawJ-a0pOTtcE1k): esempio dell'associazione che ha organizzato la prima edizione.
 
 ## Web app

@@ -7,6 +7,10 @@ description: "Come riusare la web app dell'evento e quali condizioni rispettare 
 
 La web app dell'evento è riutilizzabile, ma tratta dati personali: il percorso privacy va avviato per primo e con largo anticipo.
 
+:::caution[Bozza in definizione]
+Questa pagina è una grande bozza ancora in definizione: descrive solo come è andata per il primo Thematic Day. La web app realizzata per questa prima edizione verrà usata per tutti i Thematic Day.
+:::
+
 ## Che cosa offre la web app
 
 - Agenda in tempo reale, classifica del quiz, pass con QR, modalità amministratore e modalità proiettore.

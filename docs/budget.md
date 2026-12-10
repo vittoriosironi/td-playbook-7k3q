@@ -6,6 +6,10 @@ description: "Come si coprono stampe e materiali di un Thematic Day e chi gestis
 
 L'associazione non gestisce denaro degli sponsor e non tratta importi. Le spese operative passano da un codice progetto indicato dal CRO.
 
+:::warning[Chiedi sempre prima]
+Per tutta la questione fondi: prima di usare soldi, con codice progetto o altro, chiedi sempre al referente istituzionale (Marco Domenico Santambrogio).
+:::
+
 ## Stampe e materiali
 
 1. Chiedi al CRO il codice progetto su cui imputare la spesa dell'edizione.

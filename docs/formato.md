@@ -17,12 +17,11 @@ Un Thematic Day è una giornata dedicata a un tema deep-tech, co-organizzata da 
 
 ## Caratteristiche fisse
 
-- L'evento si tiene in inglese.
 - L'iscrizione è gratuita e avviene tramite form (vedi [Pipeline D](/pipeline-d-iscrizioni)).
 - Le track si definiscono in base al tema dell'edizione e alle startup coinvolte.
 
-:::warning[Lo speed dating non è recruiting]
-Lo speed dating è un'attività tecnica: studenti e aziende parlano di tecnologia e progetti. Il recruiting passa solo dal programma di partnership del Career Service (vedi [Pipeline A](/pipeline-a-startup)).
+:::warning[Speed dating e recruiting]
+Lo speed dating è un'attività tecnica: studenti e aziende parlano di tecnologia e progetti. Il recruiting è possibile solo per le startup e le aziende che hanno firmato la partnership con il Career Service; per tutte le altre resta un'attività senza recruiting (vedi [Pipeline A](/pipeline-a-startup)).
 :::
 
 :::note[Esempio dalla prima edizione]

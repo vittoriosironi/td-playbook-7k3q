@@ -13,7 +13,7 @@ This covers the people on stage: track chairs, the keynote, plenary guests and s
 - Send each chair an email with: the list of speakers in their track, the format (a 15-minute talk per startup and a round table of about 30 minutes moderated by the chair), suggested discussion topics and the programme attached.
 
 :::warning[The advance-notice rule]
-Before sending an institutional invitation that touches a professor's area, let them know informally.
+Before sending an institutional invitation that touches a professor's area, let them know informally. Very important: before contacting any professor, check with the institutional contact and, if needed, with the professor of reference for that possible Thematic Day (as Paolo Cremonesi was for the Quantum edition).
 :::
 
 ## Opening keynote

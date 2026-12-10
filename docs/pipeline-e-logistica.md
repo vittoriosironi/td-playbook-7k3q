@@ -16,8 +16,8 @@ Tutto ciò che deve essere pronto fisicamente il giorno dell'evento. I tempi di 
 
 ## Badge ed etichette
 
-- **Badge**: li gestisce il referente istituzionale con Poliprint. Sono card A6 con lo spazio per l'etichetta con il nome.
-- **Etichette adesive**: sono a carico dell'associazione, sempre tramite Poliprint. Il formato si decide sul badge.
+- **Badge**: li gestisce il referente istituzionale con Poliprint. I badge sono gli stessi per tutti i Thematic Day: sono card A6 con lo spazio per l'etichetta con il nome.
+- **Etichette adesive**: sono a carico dell'associazione, sempre tramite Poliprint. Il formato si decide sul badge. Una volta chiuse le iscrizioni, l'associazione prepara tutte le scritte seguendo il template dell'associazione (vedi [il template della prima edizione](/files/template-etichette-badge-tdq.pdf): etichette 90x50 mm, 10 per foglio A4, con nome e track).
 - **File di stampa**: un unico PDF con tutte le etichette, generato dall'export delle iscrizioni.
 - **Cordoncini**: verifica per tempo con il referente istituzionale quanti sono disponibili e dove ritirarli.
 

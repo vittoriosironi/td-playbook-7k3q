@@ -16,8 +16,8 @@ Everything that must be physically ready on the day. Printing and set-up times a
 
 ## Badges and labels
 
-- **Badges**: handled by the institutional contact with Poliprint. They are A6 cards with space for the name label.
-- **Adhesive labels**: the association's responsibility, again through Poliprint. The format is decided from the badge.
+- **Badges**: handled by the institutional contact with Poliprint. The badges are the same for every Thematic Day: A6 cards with space for the name label.
+- **Adhesive labels**: the association's responsibility, again through Poliprint. The format is decided from the badge. Once registrations are closed, the association prepares all the texts following the association's template (see [the first edition's template](/files/template-etichette-badge-tdq.pdf): 90x50 mm labels, 10 per A4 sheet, with name and track).
 - **Print file**: a single PDF with all the labels, generated from the registration export.
 - **Lanyards**: check in good time with the institutional contact how many are available and where to collect them.
 

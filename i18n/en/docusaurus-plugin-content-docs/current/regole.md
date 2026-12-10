@@ -11,7 +11,7 @@ These are the gates that apply to every edition. They are sequential and indepen
 2. **The go-ahead for first contact does not cover logos, communication or partnership.** Each step has its own gate.
 3. **Logos only with an active partnership and a contract.** Company and speaker names can always be used; the only logo allowed is the main sponsor's, once the contract is signed. [Pipeline A](/pipeline-a-startup)
 4. **Posters and materials featuring the sponsor do not circulate before the contract is signed**, even if the artwork is already approved. [Pipeline B](/pipeline-b-main-sponsor)
-5. **Speed dating is always technical, never recruiting.** Recruiting goes only through the Career Service partnership programme.
+5. **Speed dating is a technical activity.** Recruiting is allowed only for startups and companies that have signed the partnership with the Career Service.
 6. **The financial negotiation belongs to the CRO.** The association does not discuss amounts with companies and sponsors.
 
 ## Quick table: who approves what

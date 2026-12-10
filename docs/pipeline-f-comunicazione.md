@@ -5,7 +5,7 @@ slug: /pipeline-f-comunicazione
 description: "Piano dei post, materiali, agenda e locandina di un Thematic Day, con le regole su loghi, nomi e foto."
 ---
 
-La comunicazione ufficiale esce sui canali Polimi Innovators; l'associazione pubblica sui propri. Le regole su loghi e foto valgono per entrambi.
+I post li fa sempre la Comunicazione Polimi (Polimi Innovators) sui canali ufficiali; l'associazione rilancia i loro post sui propri canali e può dare suggerimenti e bozze su come farli. Le regole su loghi e foto valgono per entrambi.
 
 ## Regole fisse
 
@@ -18,7 +18,7 @@ La comunicazione ufficiale esce sui canali Polimi Innovators; l'associazione pub
 1. **Concorda il piano dei post** con il referente istituzionale.
 2. **Raccogli i materiali in una cartella condivisa**: foto degli speaker (solo con consenso), grafiche, bozze di layout.
 3. **Fai approvare le bozze** prima di inviarle a chi pubblica.
-4. **Pubblica**: la comunicazione Polimi Innovators esce sui canali ufficiali; l'associazione pubblica sui propri canali e rilancia.
+4. **Pubblica**: i post escono sui canali ufficiali della Comunicazione Polimi; l'associazione li rilancia sui propri canali.
 5. **Dopo l'evento**: invia per mail le foto migliori alla comunicazione Polimi Innovators e all'ufficio grafico, solo con persone che hanno dato il consenso. I ringraziamenti li coordina il referente istituzionale.
 
 ## Materiali

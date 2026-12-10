@@ -13,7 +13,7 @@ Riguarda le persone sul palco: i chair delle track, il keynote, gli ospiti della
 - Invia a ogni chair una mail con: l'elenco degli speaker della sua track, il formato (talk da 15 minuti per startup e tavola rotonda di circa 30 minuti moderata dal chair), i temi di discussione suggeriti e il programma in allegato.
 
 :::warning[Regola del preavviso]
-Prima di mandare un invito istituzionale che tocca l'ambito di un professore, avvisalo in modo informale.
+Prima di mandare un invito istituzionale che tocca l'ambito di un professore, avvisalo in modo informale. Molto importante: prima di contattare qualsiasi professore, senti il referente istituzionale e, se serve, anche il professore di riferimento per quel possibile Thematic Day (come Paolo Cremonesi per l'edizione Quantum).
 :::
 
 ## Keynote di apertura

@@ -11,12 +11,12 @@ Le iscrizioni passano da un unico form, che è anche la fonte dei dati per badge
 
 1. **Chiedi il form al referente istituzionale.** È un Microsoft Form gestito lato PIE e include il consenso all'uso delle foto.
 2. **Adatta le domande.** Servono anche i campi per gli speaker (affiliazione, ruolo) e una domanda sugli interessi o sulla track preferita, utile per assegnare le aule.
-3. **Chiudi le iscrizioni circa 10 giorni prima dell'evento.** Dopo la chiusura si riapre a mano solo per speaker e sponsor.
+3. **Chiudi le iscrizioni in base ai posti disponibili.** Non è una regola fissa: la prima edizione ha chiuso circa 10 giorni prima dell'evento, ma la data dipende dai posti disponibili e dai tempi di stampa. Dopo la chiusura si riapre a mano solo per speaker e sponsor.
 4. **Esporta le iscrizioni in Excel.** È la base per badge ed etichette: elimina i duplicati tenendo l'iscrizione più recente.
 5. **Scrivi agli iscritti qualche giorno prima** con agenda, sede e dettagli pratici.
 
-:::tip[Perché chiudere 10 giorni prima]
-La data di chiusura dipende dalla stampa: le etichette dei badge richiedono circa 3 giorni lavorativi e la settimana prima dell'evento è già piena (vedi [Pipeline E](/pipeline-e-logistica)).
+:::tip[Perché chiudere in anticipo]
+La data di chiusura dipende anche dalla stampa: le etichette dei badge richiedono circa 3 giorni lavorativi e la settimana prima dell'evento è già piena (vedi [Pipeline E](/pipeline-e-logistica)).
 :::
 
 ## Attenzioni

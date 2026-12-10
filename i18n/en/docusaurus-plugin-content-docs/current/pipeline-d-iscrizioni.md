@@ -11,12 +11,12 @@ Registrations go through a single form, which is also the data source for badges
 
 1. **Ask the institutional contact for the form.** It is a Microsoft Form managed on the PIE side and includes consent to the use of photos.
 2. **Adapt the questions.** You also need fields for speakers (affiliation, role) and a question on interests or preferred track, useful for assigning rooms.
-3. **Close registrations about 10 days before the event.** After closing, the form is reopened by hand only for speakers and sponsors.
+3. **Close registrations based on the places available.** This is not a fixed rule: the first edition closed about 10 days before the event, but the date depends on the places available and on printing times. After closing, the form is reopened by hand only for speakers and sponsors.
 4. **Export the registrations to Excel.** This is the basis for badges and labels: remove duplicates, keeping the most recent registration.
 5. **Write to registrants a few days before** with the agenda, the venue and practical details.
 
-:::tip[Why close 10 days before]
-The closing date depends on printing: badge labels take about 3 working days and the week before the event is already full (see [Pipeline E](/pipeline-e-logistica)).
+:::tip[Why close early]
+The closing date also depends on printing: badge labels take about 3 working days and the week before the event is already full (see [Pipeline E](/pipeline-e-logistica)).
 :::
 
 ## Points to watch

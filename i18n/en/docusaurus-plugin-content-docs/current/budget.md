@@ -6,6 +6,10 @@ description: "How printing and materials for a Thematic Day are covered and who 
 
 The association does not handle sponsors' money and does not negotiate amounts. Operating expenses go on a project code indicated by the CRO.
 
+:::warning[Always ask first]
+For everything about funds: before using money, with a project code or otherwise, always ask the institutional contact (Marco Domenico Santambrogio).
+:::
+
 ## Printing and materials
 
 1. Ask the CRO for the project code to charge the edition's expenses to.

@@ -7,6 +7,10 @@ description: "How to reuse the event web app and which conditions to meet for pr
 
 The event web app is reusable, but it processes personal data: the privacy process must be started first and well in advance.
 
+:::caution[Draft being defined]
+This page is a large draft still being defined: it only describes how things went for the first Thematic Day. The web app built for this first edition will be used for all Thematic Days.
+:::
+
 ## What the web app offers
 
 - Live agenda, quiz leaderboard, QR pass, admin mode and projector mode.

@@ -39,7 +39,7 @@ Everything that must be physically ready on the day. Printing and set-up times a
 - Decide in good time, by name, who collects and who assembles.
 
 :::note[Example from the first edition]
-Labels were 63.5 x 38 mm, 21 per A4 sheet, in black and white. The venue was booked from before opening until early afternoon, to cover setting up and taking down.
+Labels were 90x50 mm, 10 per A4 sheet, in black and white. The venue was booked from before opening until early afternoon, to cover setting up and taking down.
 :::
 
 :::tip[Lesson learned]

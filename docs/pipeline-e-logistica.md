@@ -39,7 +39,7 @@ Tutto ciò che deve essere pronto fisicamente il giorno dell'evento. I tempi di 
 - Definisci per tempo, per nome, chi ritira e chi monta.
 
 :::note[Esempio dalla prima edizione]
-Le etichette erano in formato 63,5 x 38 mm, 21 per foglio A4, in bianco e nero. La sede è stata prenotata da prima dell'apertura fino al primo pomeriggio, così da coprire montaggio e smontaggio.
+Le etichette erano in formato 90x50 mm, 10 per foglio A4, in bianco e nero. La sede è stata prenotata da prima dell'apertura fino al primo pomeriggio, così da coprire montaggio e smontaggio.
 :::
 
 :::tip[Lezione appresa]

@@ -14,8 +14,8 @@ La regola PIE chiede almeno 3 mesi lavorativi di anticipo per un evento con spea
 
 | Quando | Che cosa fare | Pipeline |
 | --- | --- | --- |
-| Appena scelta l'edizione | Avvia il percorso privacy della web app. Chiedi sale e form al referente istituzionale. | [G](/pipeline-g-webapp), [E](/pipeline-e-logistica), [D](/pipeline-d-iscrizioni) |
-| 6 settimane prima | Invia al Career Service la lista dei contatti startup. Appena arriva il via libera, invia la lista dei prospect main sponsor. | [A](/pipeline-a-startup), [B](/pipeline-b-main-sponsor) |
+| Appena scelta l'edizione | Definisci i ruoli PIE Makers dell'edizione (PM.CS, PM, RTD e VRTD); RTD e PM convergono con il referente istituzionale sulla struttura del Thematic Day. Avvia il percorso privacy della web app. Chiedi sale e form al referente istituzionale. | [G](/pipeline-g-webapp), [E](/pipeline-e-logistica), [D](/pipeline-d-iscrizioni) |
+| 6 settimane prima | Avvia in parallelo le verifiche delle due liste: startup con il Career Service, main sponsor con il CRO. | [A](/pipeline-a-startup), [B](/pipeline-b-main-sponsor) |
 | 5 settimane prima | Primi inviti alle startup. | [A](/pipeline-a-startup) |
 | 4-3 settimane prima | Conferme degli speaker, call di preparazione, trattativa con il main sponsor tramite il CRO, proposta di plenaria approvata dal referente istituzionale. | [B](/pipeline-b-main-sponsor), [C](/pipeline-c-speaker) |
 | 2 settimane prima | Sopralluogo, allocazione delle aule, piano di comunicazione, bozze grafiche. | [E](/pipeline-e-logistica), [F](/pipeline-f-comunicazione) |
@@ -26,7 +26,7 @@ La regola PIE chiede almeno 3 mesi lavorativi di anticipo per un evento con spea
 
 ## Controlli prima di ogni fase
 
-- Hai il via libera del Career Service prima di scrivere alle aziende?
+- Hai il via libera del Career Service per le startup e la verifica del CRO prima di scrivere ai possibili main sponsor?
 - Il contratto con lo sponsor è firmato prima di far circolare materiali con il suo logo?
 - Le grafiche usano solo nomi, senza loghi di startup?
 - L'ordine di stampa parte con almeno 3 giorni lavorativi di margine?

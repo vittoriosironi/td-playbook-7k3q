@@ -9,7 +9,7 @@ Registrations go through a single form, which is also the data source for badges
 
 ## Steps
 
-1. **Ask the institutional contact for the form.** It is a Microsoft Form managed on the PIE side and includes consent to the use of photos.
+1. **Ask the institutional contact for the form.** They create it, as a Microsoft Form managed on the PIE side with consent to the use of photos, and share it with the PM.CS and the RTD.
 2. **Adapt the questions.** You also need fields for speakers (affiliation, role) and a question on interests or preferred track, useful for assigning rooms.
 3. **Close registrations based on the places available.** This is not a fixed rule: the first edition closed about 10 days before the event, but the date depends on the places available and on printing times. After closing, the form is reopened by hand only for speakers and sponsors.
 4. **Export the registrations to Excel.** This is the basis for badges and labels: remove duplicates, keeping the most recent registration.

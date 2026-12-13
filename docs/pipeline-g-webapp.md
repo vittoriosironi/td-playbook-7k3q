@@ -15,6 +15,7 @@ Questa pagina è una grande bozza ancora in definizione: descrive solo come è a
 
 - Agenda in tempo reale, classifica del quiz, pass con QR, modalità amministratore e modalità proiettore.
 - I contenuti si cambiano tramite file JSON, senza toccare il codice: chiedi al team tecnico dell'associazione che l'ha sviluppata.
+- Se si usa la web app, l’RTD la adatta all’edizione quando speaker, startup e sponsor sono confermati. Il percorso privacy parte prima.
 - È prevista l'integrazione nella piattaforma PIE: prima di riusarla verifica lo stato con il referente istituzionale.
 
 ## Il modello privacy

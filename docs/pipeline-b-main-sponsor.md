@@ -9,12 +9,11 @@ L'associazione individua i possibili sponsor e presenta l'evento. Trattativa, im
 
 ## Passi
 
-1. **Prepara la lista dei prospect.** Un file Excel con aziende e fondi di venture capital che potrebbero fare da main sponsor.
-2. **Invia la lista al Career Service** per la valutazione.
-3. **Passa la lista al CRO** solo dopo che il Career Service ha dato il via libera al primo contatto.
-4. **Privilegia i contatti già avviati**: eventi di settore, conoscenze dirette. Dopo il primo scambio, presenta l'azienda al CRO con una mail di introduzione, con in Cc il referente istituzionale e i referenti dell'associazione.
-5. **Lascia la guida al CRO.** Da quel momento il CRO cura bozza di contratto, aspetti economici e materiali da sottoporre all'azienda per approvazione. L'associazione resta coinvolta solo per gli aspetti legati all'evento.
-6. **Attendi la firma del contratto** prima di far circolare qualunque materiale con il logo dello sponsor.
+1. **Prepara la lista dei prospect.** La preparano RTD e PM: un file Excel con aziende e fondi di venture capital che potrebbero fare da main sponsor.
+2. **Fai verificare la lista al CRO prima di contattare i prospect.** L'RTD scrive al referente CRO per le sponsorizzazioni, da confermare a inizio edizione, con in Cc il referente istituzionale e il PM.
+3. **Scrivi ai possibili main sponsor coordinandoti con il CRO.** L'RTD invia la mail di template (vedi [Template e materiali](/template)), con in Cc il referente CRO, il referente istituzionale e il PM. Privilegia i contatti già avviati: eventi di settore, conoscenze dirette.
+4. **Lascia la guida al CRO.** Da quel momento il CRO cura bozza di contratto, aspetti economici e materiali da sottoporre all'azienda per approvazione. L'associazione resta coinvolta solo per gli aspetti legati all'evento.
+5. **Attendi la firma del contratto** prima di far circolare qualunque materiale con il logo dello sponsor.
 
 :::warning[Gate: pubblicazione]
 Locandina e materiali con il logo dello sponsor non circolano finché il contratto non è firmato. L'approvazione della grafica da parte dello sponsor non è un'autorizzazione a pubblicare.

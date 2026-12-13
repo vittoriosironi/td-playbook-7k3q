@@ -9,12 +9,11 @@ The association identifies possible sponsors and presents the event. Negotiation
 
 ## Steps
 
-1. **Prepare the prospect list.** An Excel file with companies and venture capital funds that could act as main sponsor.
-2. **Send the list to the Career Service** for evaluation.
-3. **Pass the list to the CRO** only after the Career Service has given the go-ahead for first contact.
-4. **Favour contacts that are already open**: industry events, direct acquaintances. After the first exchange, introduce the company to the CRO by email, with the institutional contact and the association's contacts in Cc.
-5. **Let the CRO lead.** From then on the CRO handles the draft contract, the financial matters and the materials to submit to the company for approval. The association stays involved only on event-related matters.
-6. **Wait for the contract to be signed** before circulating any material with the sponsor's logo.
+1. **Prepare the prospect list.** The RTD and the PM prepare it: an Excel file with companies and venture capital funds that could act as main sponsor.
+2. **Have the list checked by the CRO before contacting prospects.** The RTD writes to the CRO sponsorship contact, to be confirmed at the start of the edition, with the institutional contact and the PM in Cc.
+3. **Write to the possible main sponsors in coordination with the CRO.** The RTD sends the template email (see [Templates and materials](/template)), with the CRO contact, the institutional contact and the PM in Cc. Favour contacts that are already open: industry events, direct acquaintances.
+4. **Let the CRO lead.** From then on the CRO handles the draft contract, the financial matters and the materials to submit to the company for approval. The association stays involved only on event-related matters.
+5. **Wait for the contract to be signed** before circulating any material with the sponsor's logo.
 
 :::warning[Gate: publication]
 Posters and materials with the sponsor's logo do not circulate until the contract is signed. The sponsor's approval of the artwork is not an authorisation to publish.

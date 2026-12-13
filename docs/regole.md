@@ -7,7 +7,7 @@ description: "I sei gate autorizzativi che valgono per ogni Thematic Day."
 
 Sono i gate che valgono per ogni edizione. Sono sequenziali e indipendenti: ottenere un'autorizzazione non vale per il passo successivo.
 
-1. **Nessun contatto con le aziende prima del via libera del Career Service** sulla lista dei contatti. [Pipeline A](/pipeline-a-startup)
+1. **Nessun primo invito prima della verifica della lista:** Career Service per le startup, CRO per il main sponsor. [Pipeline A](/pipeline-a-startup) e [Pipeline B](/pipeline-b-main-sponsor)
 2. **Il via libera al primo contatto non copre loghi, comunicazione o partnership.** Ogni passo ha il suo gate.
 3. **Loghi solo con partnership attiva e contratto.** I nomi di aziende e speaker si possono sempre usare; l'unico logo ammesso è quello del main sponsor, a contratto firmato. [Pipeline A](/pipeline-a-startup)
 4. **Locandina e materiali con lo sponsor non circolano prima della firma del contratto**, anche se la grafica è già approvata. [Pipeline B](/pipeline-b-main-sponsor)
@@ -18,8 +18,8 @@ Sono i gate che valgono per ogni edizione. Sono sequenziali e indipendenti: otte
 
 | Che cosa vuoi fare | Chi autorizza | Quando sei autorizzato |
 | --- | --- | --- |
-| Scrivere a un'azienda o a una startup | Career Service | Dopo il via libera sulla lista dei contatti |
-| Proporre una sponsorship | Career Service, poi CRO | Dopo il via libera; la trattativa la conduce il CRO |
+| Invitare una startup | Career Service | Dopo il via libera sulla lista dei contatti |
+| Contattare un possibile main sponsor | CRO | Dopo la verifica della lista e in coordinamento con il CRO; la trattativa la conduce il CRO |
 | Usare il nome di un'azienda o di uno speaker | Nessuna autorizzazione | Sempre, online e offline |
 | Usare il logo di un'azienda | Politecnico | Solo con partnership attiva e contratto |
 | Pubblicare materiali con il logo dello sponsor | CRO | Solo dopo la firma del contratto |

@@ -9,7 +9,7 @@ Le iscrizioni passano da un unico form, che è anche la fonte dei dati per badge
 
 ## Passi
 
-1. **Chiedi il form al referente istituzionale.** È un Microsoft Form gestito lato PIE e include il consenso all'uso delle foto.
+1. **Chiedi il form al referente istituzionale.** Lo crea lui, come Microsoft Form gestito lato PIE con il consenso all'uso delle foto, e lo condivide con PM.CS e RTD.
 2. **Adatta le domande.** Servono anche i campi per gli speaker (affiliazione, ruolo) e una domanda sugli interessi o sulla track preferita, utile per assegnare le aule.
 3. **Chiudi le iscrizioni in base ai posti disponibili.** Non è una regola fissa: la prima edizione ha chiuso circa 10 giorni prima dell'evento, ma la data dipende dai posti disponibili e dai tempi di stampa. Dopo la chiusura si riapre a mano solo per speaker e sponsor.
 4. **Esporta le iscrizioni in Excel.** È la base per badge ed etichette: elimina i duplicati tenendo l'iscrizione più recente.

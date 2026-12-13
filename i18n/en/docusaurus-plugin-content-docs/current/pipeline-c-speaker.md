@@ -10,6 +10,7 @@ This covers the people on stage: track chairs, the keynote, plenary guests and s
 ## Track chairs
 
 - Chairs are Politecnico professors.
+- The list of professors to contact as chairs is defined with the institutional contact: the RTD coordinates with them before any invitation.
 - Send each chair an email with: the list of speakers in their track, the format (a 15-minute talk per startup and a round table of about 30 minutes moderated by the chair), suggested discussion topics and the programme attached.
 
 :::warning[The advance-notice rule]

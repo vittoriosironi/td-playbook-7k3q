@@ -10,6 +10,7 @@ Riguarda le persone sul palco: i chair delle track, il keynote, gli ospiti della
 ## Chair delle track
 
 - I chair sono professori del Politecnico.
+- La lista dei docenti da contattare come chair si definisce con il referente istituzionale: l'RTD si coordina con lui prima di qualsiasi invito.
 - Invia a ogni chair una mail con: l'elenco degli speaker della sua track, il formato (talk da 15 minuti per startup e tavola rotonda di circa 30 minuti moderata dal chair), i temi di discussione suggeriti e il programma in allegato.
 
 :::warning[Regola del preavviso]

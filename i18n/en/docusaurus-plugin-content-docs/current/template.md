@@ -11,6 +11,7 @@ Models that came out of the first edition. Copy and adapt them: they contain ref
 
 - Activity and volunteer plan: example from the first edition; ask the association team for a copy.
 - Outline for calls with companies: example from the first edition; ask the association team for a copy.
+- First-contact emails: ask the first edition’s team for the two templates (startup and main sponsor). Ask the Career Service for the current startup services guide.
 - [Official poster with the first edition's programme (PDF)](/files/locandina-thematic-day-quantum.pdf): a shareable example of what the event programme looked like. In the first edition the live-updated programme was in the event web app.
 
 ## Printing and graphics

@@ -11,6 +11,7 @@ Modelli nati dalla prima edizione. Copiali e adattali: contengono riferimenti a 
 
 - Piano attività e volontari: esempio dalla prima edizione, chiedi una copia al team dell'associazione.
 - Scaletta per le call con le aziende: esempio dalla prima edizione, chiedi una copia al team dell'associazione.
+- Mail di primo contatto: recupera i due template (startup e main sponsor) dal team della prima edizione. Per le startup chiedi anche al Career Service la carta dei servizi aggiornata.
 - [Locandina con il programma ufficiale della prima edizione (PDF)](/files/locandina-thematic-day-quantum.pdf): esempio condivisibile di com'era fatto il programma dell'evento. Nella prima edizione il programma aggiornato in tempo reale era nella web app dell'evento.
 
 ## Stampe e grafica

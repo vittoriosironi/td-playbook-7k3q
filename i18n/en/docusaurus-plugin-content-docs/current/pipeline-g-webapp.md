@@ -15,6 +15,7 @@ This page is a large draft still being defined: it only describes how things wen
 
 - Live agenda, quiz leaderboard, QR pass, admin mode and projector mode.
 - Contents are changed through JSON files, without touching the code: ask the tech team of the association that developed it.
+- If the app is used, the RTD adapts it once speakers, startups and sponsors are confirmed. Start the privacy process earlier.
 - Integration into the PIE platform is planned: before reusing the app, check the status with the institutional contact.
 
 ## The privacy model

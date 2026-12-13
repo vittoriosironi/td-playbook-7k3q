@@ -98,6 +98,6 @@ The agreement is valid for the **reference semester** indicated at signing. Init
 
 Relevant changes must be communicated promptly: loss of student status or replacement of the contact person, for students and groups; changes of name, legal form, representation or declared requirements, for associations and other entities with legal personality.
 
-:::caution To be completed
+:::caution[To be completed]
 Indicate here where to find the Project Form and the Agreement form, and who to contact to submit a proposal.
 :::

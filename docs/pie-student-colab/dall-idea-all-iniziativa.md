@@ -98,6 +98,6 @@ L'accordo è valido per il **semestre di riferimento** indicato alla firma. Le i
 
 Vanno comunicate tempestivamente le variazioni rilevanti: la perdita della qualità di studente o la sostituzione del referente, per studenti e gruppi; le modifiche di denominazione, forma giuridica, rappresentanza o requisiti dichiarati, per le associazioni e gli altri soggetti con personalità giuridica.
 
-:::caution Da completare
+:::caution[Da completare]
 Indicare qui dove reperire la Scheda Progetto e il modulo del Patto, e a quali contatti rivolgersi per presentare una proposta.
 :::

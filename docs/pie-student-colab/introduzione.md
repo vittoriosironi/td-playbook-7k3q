@@ -34,7 +34,7 @@ Dallo spazio CoLab nascono e crescono iniziative come gli IDEAS Meetup, la PIE F
 Questa guida è il riferimento ufficiale per chi vuole partecipare a CoLab o proporre un'iniziativa.
 
 - [Chi può partecipare](./chi-puo-partecipare.md): destinatari, PIE Makers e partecipanti a singole iniziative.
-- [Attività e community](./attivita-e-community.md): incontri, calendario, IDEAS Meetup, Fireside Series e Thematic Days.
+- [Attività e community](./attivita-e-community.md): incontri, sedi, IDEAS Meetup, Fireside Series e Thematic Days.
 - [Valori e principi](./valori-e-principi.md): i valori del Politecnico e i principi della collaborazione.
 - [Dall'idea all'iniziativa](./dall-idea-all-iniziativa.md): il percorso di proposta, valutazione, pianificazione e realizzazione.
 - [Regole e divieti](./regole-e-divieti.md): soggetti esterni, proprietà intellettuale, spazi, dati e conseguenze delle violazioni.

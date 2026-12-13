@@ -34,7 +34,7 @@ Initiatives such as the IDEAS Meetups, the PIE Fireside Series and the PIE Thema
 This guide is the official reference for anyone who wants to take part in CoLab or propose an initiative.
 
 - [Who can take part](./chi-puo-partecipare.md): audience, PIE Makers and participants in individual initiatives.
-- [Activities and community](./attivita-e-community.md): meetings, calendar, IDEAS Meetup, Fireside Series and Thematic Days.
+- [Activities and community](./attivita-e-community.md): meetings, venues, IDEAS Meetup, Fireside Series and Thematic Days.
 - [Values and principles](./valori-e-principi.md): the Politecnico's values and the principles of collaboration.
 - [From idea to initiative](./dall-idea-all-iniziativa.md): the path of proposal, evaluation, planning and delivery.
 - [Rules and prohibitions](./regole-e-divieti.md): external parties, intellectual property, spaces, data and consequences of breaches.

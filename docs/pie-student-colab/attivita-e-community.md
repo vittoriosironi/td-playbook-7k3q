@@ -25,15 +25,8 @@ Ogni **due settimane** si tiene un incontro aperto a tutti gli studenti che vogl
 - **Leonardo:** PT1, Edificio 20A, Via Ponzio 34/5
 - **Bovisa:** Innovators Space, Edificio BL 27, Via Lambruschini 4
 
-### Calendario
-
-| Semestre | Leonardo | Bovisa |
-| --- | --- | --- |
-| Primo | 17 settembre, 15 ottobre, 5 novembre, 10 dicembre | 22 ottobre, 17 novembre, 17 dicembre |
-| Secondo | 21 gennaio, 25 febbraio, 25 marzo, 22 aprile, 27 maggio | 9 febbraio, 9 marzo, 6 aprile, 11 maggio |
-
-:::caution
-Il calendario è quello pubblicato sulla [pagina ufficiale di PIE Student CoLab](https://www.polimi.it/ricerca/polimi-innovators/education-and-development/pie/pie-campus/pie-student-colab) per l'anno accademico in corso. In caso di differenze fa fede la pagina ufficiale.
+:::note[Calendario]
+Le date degli incontri cambiano a ogni anno accademico e sono pubblicate sulla [pagina ufficiale di PIE Student CoLab](https://www.polimi.it/ricerca/polimi-innovators/education-and-development/pie/pie-campus/pie-student-colab).
 :::
 
 ## IDEAS Meetup

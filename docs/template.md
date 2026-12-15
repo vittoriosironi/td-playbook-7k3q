@@ -13,6 +13,10 @@ Modelli nati dalla prima edizione. Copiali e adattali: contengono riferimenti a 
 - Scaletta per le call con le aziende: esempio dalla prima edizione, chiedi una copia al team dell'associazione.
 - Mail di primo contatto: recupera i due template (startup e main sponsor) dal team della prima edizione. Per le startup chiedi anche al Career Service la carta dei servizi aggiornata.
 
+## Invito alle startup: esempio della prima edizione {#invito-startup-prima-edizione}
+
+[Scarica la bozza di invito del 2 novembre 2026 (TXT)](/files/invito-startup-prima-edizione.txt). È la bozza della prima edizione, con la sola modifica alla frase sullo speed dating. È un esempio storico, non da inviare così com'è: banchetto, pranzo e formato dello speed dating non sono impegni per le prossime edizioni. Per ogni nuovo invito, segui la [Pipeline A](/pipeline-a-startup) e usa i materiali aggiornati del Career Service. Il recruiting è riservato alle realtà con una partnership firmata.
+
 ## Stampe e grafica
 
 - [Template delle etichette badge della prima edizione (PDF)](/files/template-etichette-badge-tdq.pdf): etichette 90x50 mm, 10 per foglio A4, con nome e track (nomi fittizi). Tienilo come template in una cartella condivisa dell'associazione, così la prossima edizione parte da un file già pronto.

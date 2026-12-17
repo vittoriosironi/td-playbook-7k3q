@@ -15,7 +15,7 @@ Models that came out of the first edition. Copy and adapt them: they contain ref
 
 ## Startup invitation: first-edition example {#invito-startup-prima-edizione}
 
-[Download the invitation draft dated 2 November 2026 (TXT, in Italian)](/files/invito-startup-prima-edizione.txt). This is the first-edition draft, with only the sentence about speed dating edited. It is a historical example, not for sending as-is: the stand, lunch and speed-dating format are not commitments for future editions. For new invitations, follow [Pipeline A](/pipeline-a-startup) and use the Career Service's current materials. Recruiting is limited to organisations with a signed partnership.
+[Download the invitation draft dated 2 November 2026 (TXT, in Italian)](/files/invito-startup-prima-edizione.txt). This is the first-edition draft, with only the sentence about speed dating edited. **Thematic Day Quantum is a historical exception, not a precedent.** Do not send this text as-is: the stand, lunch and speed-dating format are not commitments for future editions. For new invitations, follow [Pipeline A](/pipeline-a-startup) and use the Career Service's current materials. A startup may take part only after signing the Services Charter. Recruiting is limited to organisations with a signed partnership.
 
 ## Printing and graphics
 

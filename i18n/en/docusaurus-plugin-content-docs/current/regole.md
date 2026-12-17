@@ -18,7 +18,8 @@ These are the gates that apply to every edition. They are sequential and indepen
 
 | What you want to do | Who approves | When you are cleared |
 | --- | --- | --- |
-| Invite a startup | Career Service | After the go-ahead on the contact list |
+| Send a first invitation to a startup | Career Service | After the go-ahead on the contact list |
+| Confirm a startup's participation | Career Service | Only after it has signed the Services Charter, including for speaker-only participation. [Pipeline A](/pipeline-a-startup) |
 | Contact a potential main sponsor | CRO | After the list has been checked and in coordination with the CRO; the CRO leads the negotiation |
 | Use the name of a company or a speaker | No approval needed | Always, online and offline |
 | Use a company's logo | Politecnico | Only with an active partnership and a contract |

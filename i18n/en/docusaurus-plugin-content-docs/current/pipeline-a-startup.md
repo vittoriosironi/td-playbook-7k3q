@@ -26,18 +26,16 @@ One way to find contacts is to ask the track chairs who they would like to inter
 The go-ahead covers the first contact only. It does not authorise the use of logos, communication or partnership: each has its own gate.
 :::
 
-## The two ways of taking part
+## Conditions for startup participation
 
-| | Partnership programme | Taking part as a speaker |
-| --- | --- | --- |
-| Financial terms | Agreed with the Career Service | Free |
-| Talk in a technical session | Yes | Yes |
-| Booth for the whole day | Yes | No |
-| Technical speed dating | Yes | Yes |
-| Recruiting activities | Yes | No |
-| Use of the logo | Yes, with an active contract | No, name only |
+A startup may take part in the Thematic Day **only if it has signed the Career Service’s Services Charter (Carta dei servizi)**. This also applies to startups taking part only as speakers. Clearance for first contact does not confirm participation.
 
-Joining the Politecnico partnership programme for startups and scaleups is handled with the Career Service, not with the association.
+| Situation | Rule |
+| --- | --- |
+| Services Charter not signed | The startup cannot take part, including as a speaker or in technical speed dating. |
+| Services Charter signed | Check with the Career Service that the Charter has been signed before confirming participation. Agree the format and any financial terms with the Career Service. |
+| Recruiting at speed dating | Reserved for startups and companies with a signed Career Service partnership. |
+| Use of the logo | Still subject to the approvals on logos and names below. |
 
 ## Gate: logos and names
 
@@ -50,8 +48,8 @@ The reason: giving partner visibility to someone without a contract weakens the 
 
 ## Speed dating: the limit to restate
 
-Recruiting at the speed dating is reserved for startups and companies with a signed Career Service partnership. For everyone else, speed dating is a technical activity, also open to those taking part without a partnership package, always without recruiting. The limit must be restated to companies at every edition.
+Speed dating remains a technical activity. Startups must have signed the Services Charter to take part. Recruiting is reserved for startups and companies with a signed Career Service partnership. Make this distinction clear to companies at each edition.
 
-:::note[Example from the first edition]
-The Career Service replied on the contact list in two days and the first invitations went out right after. A startup without a package took part in the speed dating under an explicit agreement: no recruiting. It was an agreed case, not a general right.
+:::note[Historical exception: Thematic Day Quantum]
+At the Quantum edition, a startup without a partnership package took part in technical speed dating without recruiting under a specific agreement. This is a historical example, not a precedent: the Services Charter requirement applies to future editions.
 :::

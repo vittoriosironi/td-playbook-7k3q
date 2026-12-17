@@ -15,7 +15,7 @@ Modelli nati dalla prima edizione. Copiali e adattali: contengono riferimenti a 
 
 ## Invito alle startup: esempio della prima edizione {#invito-startup-prima-edizione}
 
-[Scarica la bozza di invito del 2 novembre 2026 (TXT)](/files/invito-startup-prima-edizione.txt). È la bozza della prima edizione, con la sola modifica alla frase sullo speed dating. È un esempio storico, non da inviare così com'è: banchetto, pranzo e formato dello speed dating non sono impegni per le prossime edizioni. Per ogni nuovo invito, segui la [Pipeline A](/pipeline-a-startup) e usa i materiali aggiornati del Career Service. Il recruiting è riservato alle realtà con una partnership firmata.
+[Scarica la bozza di invito del 2 novembre 2026 (TXT)](/files/invito-startup-prima-edizione.txt). È la bozza della prima edizione, con la sola modifica alla frase sullo speed dating. **Il Thematic Day Quantum è un'eccezione storica, non un precedente.** Non inviare questo testo così com'è: banchetto, pranzo e formato dello speed dating non sono impegni per le prossime edizioni. Per ogni nuovo invito, segui la [Pipeline A](/pipeline-a-startup) e usa i materiali aggiornati del Career Service. La startup può partecipare solo dopo aver sottoscritto la Carta dei servizi. Il recruiting è riservato alle realtà con una partnership firmata.
 
 ## Stampe e grafica
 

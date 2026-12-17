@@ -18,7 +18,8 @@ Sono i gate che valgono per ogni edizione. Sono sequenziali e indipendenti: otte
 
 | Che cosa vuoi fare | Chi autorizza | Quando sei autorizzato |
 | --- | --- | --- |
-| Invitare una startup | Career Service | Dopo il via libera sulla lista dei contatti |
+| Inviare il primo invito a una startup | Career Service | Dopo il via libera sulla lista dei contatti |
+| Confermare la partecipazione di una startup | Career Service | Solo dopo la sottoscrizione della Carta dei servizi, anche per la sola partecipazione come speaker. [Pipeline A](/pipeline-a-startup) |
 | Contattare un possibile main sponsor | CRO | Dopo la verifica della lista e in coordinamento con il CRO; la trattativa la conduce il CRO |
 | Usare il nome di un'azienda o di uno speaker | Nessuna autorizzazione | Sempre, online e offline |
 | Usare il logo di un'azienda | Politecnico | Solo con partnership attiva e contratto |

@@ -26,18 +26,16 @@ Un modo per trovare contatti è chiedere ai chair delle track chi avrebbero piac
 Il via libera riguarda solo il primo contatto. Non autorizza l'uso di loghi, la comunicazione o la partnership: per ognuno vale il suo gate.
 :::
 
-## Le due modalità di partecipazione
+## Condizioni di partecipazione delle startup
 
-| | Programma di partnership | Partecipazione come speaker |
-| --- | --- | --- |
-| Condizioni economiche | Definite con il Career Service | Gratuita |
-| Talk in una sessione tecnica | Sì | Sì |
-| Banchetto per tutta la giornata | Sì | No |
-| Speed dating tecnico | Sì | Sì |
-| Attività di recruiting | Sì | No |
-| Uso del logo | Sì, a contratto attivo | No, solo il nome |
+Una startup può partecipare al Thematic Day, anche solo come speaker, **solo se ha sottoscritto la Carta dei servizi del Career Service**. Il via libera al primo contatto non è una conferma di partecipazione.
 
-L'adesione al programma di partnership del Politecnico per startup e scaleup si gestisce con il Career Service, non con l'associazione.
+| Situazione | Regola |
+| --- | --- |
+| Carta dei servizi non sottoscritta | La startup non può partecipare, neanche come speaker o allo speed dating tecnico. |
+| Carta dei servizi sottoscritta | Verifica la sottoscrizione con il Career Service prima di confermare la partecipazione. Concorda con il Career Service le modalità e le eventuali condizioni economiche. |
+| Recruiting allo speed dating | Riservato a startup e aziende con partnership firmata con il Career Service. |
+| Uso del logo | Resta soggetto al gate su loghi e nomi qui sotto. |
 
 ## Gate: loghi e nomi
 
@@ -50,8 +48,8 @@ Il motivo: dare visibilità da partner a chi non ha un contratto indebolisce il 
 
 ## Speed dating: il limite da ribadire
 
-Il recruiting allo speed dating è riservato a startup e aziende con partnership firmata con il Career Service. Per tutte le altre lo speed dating è un'attività tecnica, aperta anche a chi partecipa senza pacchetto di partnership, sempre senza recruiting. Il limite va ribadito alle aziende a ogni edizione.
+Lo speed dating resta un'attività tecnica. Per partecipare, le startup devono aver sottoscritto la Carta dei servizi. Il recruiting è riservato a startup e aziende con partnership firmata con il Career Service. Ribadisci la distinzione alle aziende a ogni edizione.
 
-:::note[Esempio dalla prima edizione]
-Il Career Service ha risposto sulla lista dei contatti in due giorni e i primi inviti sono partiti subito dopo. Una startup senza pacchetto ha partecipato allo speed dating con un accordo esplicito: niente recruiting. È stato un caso concordato, non un diritto generale.
+:::note[Eccezione storica: Thematic Day Quantum]
+Nell'edizione Quantum, una startup senza pacchetto di partnership ha preso parte allo speed dating tecnico senza fare recruiting, sulla base di un accordo specifico. È un esempio storico, non un precedente: per le prossime edizioni si applica il requisito della Carta dei servizi.
 :::

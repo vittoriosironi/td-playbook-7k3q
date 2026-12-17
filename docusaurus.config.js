@@ -44,6 +44,13 @@ const config = {
   themeConfig: {
     metadata: [{name: 'robots', content: 'noindex, nofollow, noarchive'}],
     colorMode: {respectPrefersColorScheme: true},
+    announcementBar: {
+      id: 'td-playbook-draft',
+      content: 'Bozza · Il playbook è in revisione',
+      backgroundColor: '#fff1c2',
+      textColor: '#422b00',
+      isCloseable: false,
+    },
     docs: {sidebar: {hideable: true}},
     tableOfContents: {minHeadingLevel: 2, maxHeadingLevel: 3},
     navbar: {

@@ -13,6 +13,7 @@ All’avvio di ogni edizione, chiedi al referente istituzionale di confermare i 
 | --- | --- | --- |
 | Referente istituzionale | Delegato del Rettore per la cultura imprenditoriale (Prof. Marco Domenico Santambrogio). Referente dei Thematic Day: form di iscrizione, badge, allestimenti, sale, atti amministrativi. | [marco.santambrogio@polimi.it](mailto:marco.santambrogio@polimi.it) |
 | Career Service | Verifica preliminare dei contatti con le aziende, programma di partnership per startup e scaleup, regole su loghi e visibilità. | aziende.careerservice@polimi.it e referente startup del Career Service |
+| Martina Menesatti | Da mettere in Cc nella prima email ad aziende e startup (Pipeline A). | [martina.menesatti@polimi.it](mailto:martina.menesatti@polimi.it) |
 | Corporate Relationship Office (CRO) | Contratti con gli sponsor, aspetti economici, fondi e codici progetto. | Referente CRO per le sponsorizzazioni |
 | Polimi Innovators, area Corporate | Fundraising e regole di visibilità della serie. | Tramite il referente istituzionale |
 | Comunicazione Polimi Innovators | Pubblicazione sui canali ufficiali Polimi Innovators. | Tramite il referente istituzionale |
